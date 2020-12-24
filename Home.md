@@ -11,7 +11,7 @@ Classified into;
 1. First setting
 2. Items that may need to be changed
 3. Advanced Setting
-4. Detailed drawing settings
+4. Advanced Setting for OEKAKI
 5. Compatibility mode
 6. Trouble shooting
 
